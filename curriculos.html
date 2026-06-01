@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vireonn - Currículos</title>
+
+    <link rel="stylesheet" href="Estilos/curriculos.css">
+
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="nav-left">
+        <div class="brand-logo">
+            <img src="Imagens/Logo.jpg" alt="Logo Vireonn" class="logo-img">
+            <span class="brand-text">Vireonn</span>
+        </div>
+    </div>
+
+    <nav class="nav-center">
+
+        <a href="minhasvagas.html" class="nav-link">
+            <span class="material-symbols-outlined">work</span>
+            Minhas Vagas
+        </a>
+
+         <a href="perfilempresa.html" class="nav-link">
+                <span class="material-symbols-outlined">business</span>
+                Perfil Empresa
+            </a>
+
+        <a href="curriculos.html" class="nav-link active">
+            <span class="material-symbols-outlined">description</span>
+            Currículos
+        </a>
+
+        <a href="mensagensE.html" class="nav-link">
+            <span class="material-symbols-outlined">chat</span>
+            Mensagens
+        </a>
+
+        <a href="configuraçoes.html" class="nav-link">
+            <span class="material-symbols-outlined">settings</span>
+            Configurações
+        </a>
+
+    </nav>
+
+    <div class="nav-right">
+        <button class="notification-btn">
+            <span class="material-symbols-outlined">notifications</span>
+        </button>
+
+        <a href="loginEmpresa.html" class="backlogin-btn">
+                    <span class="material-symbols-outlined">
+                        Logout
+                    </span>
+                </a>
+    </div>
+
+</header>
+
+<main class="dashboard-grid">
+
+    <aside class="sidebar-filters">
+
+        <div class="filter-card">
+
+            <div class="filter-header">
+                <h3>Filtros</h3>
+
+                <button class="clear-filters-btn">
+                    <span class="material-symbols-outlined">delete</span>
+                </button>
+            </div>
+
+            <div class="filter-group">
+                <label>Área profissional</label>
+
+                <select class="filter-select">
+                    <option>Todas as áreas</option>
+                    <option>Tecnologia</option>
+                    <option>Design</option>
+                    <option>Dados</option>
+                    <option>Marketing</option>
+                    <option>RH</option>
+                    <option>Financeiro</option>
+                    <option>Administrativo</option>
+                    <option>Comercial</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Localização</label>
+
+                <select class="filter-select">
+                    <option>Todas localizações</option>
+                    <option>São Paulo, SP</option>
+                    <option>Campinas, SP</option>
+                    <option>Rio de Janeiro, RJ</option>
+                    <option>Belo Horizonte, MG</option>
+                    <option>Curitiba, PR</option>
+                    <option>Recife, PE</option>
+                    <option>Salvador, BA</option>
+                    <option>Porto Alegre, RS</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Experiência</label>
+
+                <label class="checkbox-container">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Júnior</span>
+                </label>
+
+                <label class="checkbox-container">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Pleno</span>
+                </label>
+
+                <label class="checkbox-container">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Sênior</span>
+                </label>
+
+                <label class="checkbox-container">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Estágio</span>
+                </label>
+            </div>
+
+            <div class="filter-group">
+                <label>Modelo desejado</label>
+
+                <label class="checkbox-container">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Remoto</span>
+                </label>
+
+                <label class="checkbox-container">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Híbrido</span>
+                </label>
+
+                <label class="checkbox-container">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Presencial</span>
+                </label>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <section class="curriculos-content">
+
+        <div class="curriculos-header">
+
+            <div>
+                <h1>Banco de currículos</h1>
+                <p>Encontre profissionais qualificados para as vagas da sua empresa.</p>
+            </div>
+
+            <div class="search-box">
+                <span class="material-symbols-outlined">search</span>
+                <input type="text" placeholder="Buscar por nome, cargo ou habilidade">
+            </div>
+
+        </div>
+
+        <div class="curriculos-list">
+
+            <div class="resume-card">
+                <div class="resume-avatar">AL</div>
+                <div class="resume-info">
+                    <h2>Ana Luiza Martins</h2>
+                    <p>Desenvolvedora Front-End Júnior • São Paulo, SP</p>
+                    <div class="resume-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+                </div>
+                <div class="resume-actions"> 
+                    
+                    <a href="curriculoU.html">
+                        Ver currículo</a>
+                    </div>
+            </div>
+
+            <div class="resume-card">
+                <div class="resume-avatar">LC</div>
+                <div class="resume-info">
+                    <h2>Lucas Carvalho</h2>
+                    <p>Suporte Técnico Nível 1 • Recife, PE</p>
+                    <div class="resume-tags"><span>Help Desk</span><span>Windows</span><span>Redes</span><span>Atendimento</span></div>
+                </div>
+                <div class="resume-actions"><button>Ver currículo</button></div>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+
+</html>

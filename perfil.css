@@ -1,0 +1,383 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f1f5f9;
+}
+
+
+
+.navbar{
+    width:100%;
+    height:75px;
+
+    background:#ffffff;
+
+    border-bottom:1px solid #dbe2ea;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 40px;
+
+    position:sticky;
+    top:0;
+}
+
+.brand-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-img{
+    width:34px;
+}
+
+.brand-text{
+    font-size:24px;
+    font-weight:800;
+    color:#1565ff;
+}
+
+.nav-center{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+.nav-link{
+    height:46px;
+
+    padding:0 18px;
+
+    border-radius:12px;
+
+    display:flex;
+    align-items:center;
+    gap:8px;
+
+    text-decoration:none;
+
+    color:#64748b;
+
+    font-size:14px;
+    font-weight:600;
+
+    transition:0.2s;
+}
+
+.nav-link:hover{
+    background:#eff6ff;
+    color:#1565ff;
+}
+
+.nav-link.active{
+    background:#1565ff;
+    color:#ffffff;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.notification-btn{
+    width:42px;
+    height:42px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#eff6ff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+}
+
+.notification-btn span{
+    color:#1565ff;
+}
+
+.user-avatar img{
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+}
+
+
+.profile-container{
+    width:100%;
+    max-width:1400px;
+
+    margin:30px auto;
+
+    display:grid;
+    grid-template-columns:320px 1fr;
+    gap:24px;
+
+    padding:0 20px;
+}
+
+
+.profile-card,
+.skills-card,
+.content-card{
+    background:#ffffff;
+
+    border:1px solid #dbe2ea;
+    border-radius:18px;
+
+    overflow:hidden;
+}
+
+.profile-card{
+    text-align:center;
+
+    padding-bottom:24px;
+}
+
+.profile-banner{
+    width:100%;
+    height:110px;
+
+    background:linear-gradient(135deg,#1565ff,#0f172a);
+}
+
+.profile-avatar{
+    margin-top:-50px;
+}
+
+.profile-avatar img{
+    width:100px;
+    height:100px;
+
+    border-radius:50%;
+
+    border:5px solid #ffffff;
+
+    object-fit:cover;
+}
+
+.profile-card h2{
+    margin-top:14px;
+
+    color:#0f172a;
+
+    font-size:24px;
+}
+
+.profile-role{
+    margin-top:6px;
+
+    color:#1565ff;
+
+    font-weight:600;
+}
+
+.profile-location{
+    margin-top:6px;
+
+    color:#64748b;
+}
+
+.edit-profile-btn{
+    margin-top:18px;
+
+    padding:12px 22px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#1565ff;
+
+    color:#ffffff;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.2s;
+}
+
+.edit-profile-btn:hover{
+    background:#0f54db;
+}
+
+
+.skills-card{
+    margin-top:20px;
+
+    padding:20px;
+}
+
+.skills-card h3{
+    margin-bottom:16px;
+
+    color:#0f172a;
+}
+
+.skills-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skills-list span{
+    padding:8px 14px;
+
+    border-radius:999px;
+
+    background:#eff6ff;
+
+    color:#1565ff;
+
+    font-size:14px;
+    font-weight:600;
+}
+
+
+.profile-content{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.content-card{
+    padding:24px;
+}
+
+.card-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    margin-bottom:20px;
+}
+
+.card-header h3{
+    color:#0f172a;
+}
+
+.card-header button{
+    width:40px;
+    height:40px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#eff6ff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+}
+
+.card-header button span{
+    color:#1565ff;
+}
+
+.content-card p{
+    color:#475569;
+
+    line-height:1.7;
+}
+
+
+.experience-item,
+.education-item{
+    margin-top:20px;
+}
+
+.experience-item{
+    display:flex;
+    gap:16px;
+}
+
+.experience-icon{
+    width:52px;
+    height:52px;
+
+    border-radius:14px;
+
+    background:#eff6ff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.experience-icon span{
+    color:#1565ff;
+}
+
+.experience-item h4,
+.education-item h4{
+    color:#0f172a;
+
+    margin-bottom:4px;
+}
+
+.experience-item p,
+.education-item p{
+    color:#64748b;
+
+    margin-bottom:4px;
+}
+
+.experience-item span,
+.education-item span{
+    color:#94a3b8;
+
+    font-size:14px;
+}
+
+
+@media(max-width:950px){
+
+    .profile-container{
+        grid-template-columns:1fr;
+    }
+
+    .nav-center{
+        display:none;
+    }
+
+}
+.backlogin-btn{
+    width:34px;
+    height:34px;
+
+    
+
+    background:#eff6ff;
+    color:#1565ff;
+
+    border-radius:12px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    
+
+    text-decoration:none;
+
+    transition:0.2s;
+
+    overflow: hidden;
+    border: 2px solid var(--border);
+}

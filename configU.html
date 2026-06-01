@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vireonn - Configurações</title>
+
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <link rel="stylesheet" href="Estilos/configuracoes.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="nav-left">
+
+            <div class="brand-logo">
+
+                <img src="Imagens/Logo.jpg" alt="Logo Vireonn" class="logo-img">
+
+                <span class="brand-text">
+                    Vireonn
+                </span>
+
+            </div>
+
+        </div>
+
+        <nav class="nav-center">
+
+            <a href="vagas.html" class="nav-link">
+                <span class="material-symbols-outlined">work</span>
+                Vagas
+            </a>
+
+            <a href="perfil.html" class="nav-link">
+                <span class="material-symbols-outlined">person</span>
+                Meu perfil
+            </a>
+
+            <a href="mensagens.html" class="nav-link">
+                <span class="material-symbols-outlined">chat</span>
+                Mensagens
+            </a>
+
+            <a href="configuracoes.html" class="nav-link active">
+                <span class="material-symbols-outlined">settings</span>
+                Configurações
+            </a>
+
+        </nav>
+
+        <div class="nav-right">
+
+            <button class="notification-btn">
+                <span class="material-symbols-outlined">notifications</span>
+            </button>
+                <a href="loginusuario.html" class="backlogin-btn">
+                    <span class="material-symbols-outlined">
+                        Logout
+                    </span>
+                </a>
+            </div>
+        </div>
+
+    </header>
+
+    <main class="page-container">
+
+        <section class="page-header">
+
+            <div>
+                <h1>Configurações do Perfil</h1>
+
+                <p>
+                    Gerencie informações, segurança e preferências da conta.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="settings-list">
+
+            <div class="settings-card">
+
+                <div class="card-title">
+
+                    <div>
+                        <h2>Dados Pessoais</h2>
+
+                        <p>
+                            Atualize as informações principais.
+                        </p>
+                    </div>
+
+
+                </div>
+
+                <div class="grid-2">
+
+                    <div class="form-group">
+                        <label>Nome</label>
+                        <input type="text" value="Marcos Cruz">
+                    </div>
+
+                    <div class="form-group">
+                        <label>CPF</label>
+                        <input type="text" value="000.000.000-01">
+                    </div>
+
+                    <div class="form-group">
+                        <label>E-mail</label>
+                        <input type="email" placeholder="contato@usuario.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Telefone</label>
+                        <input type="text" placeholder="(11) 99999-9999">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="settings-card">
+
+                <div class="card-title">
+
+                    <div>
+                        <h2>Segurança</h2>
+
+                        <p>
+                            Altere a senha de acesso da conta.
+                        </p>
+                    </div>
+
+                    <span class="material-symbols-outlined">
+                        lock
+                    </span>
+
+                </div>
+
+                <div class="grid-2">
+
+                    <div class="form-group">
+                        <label>Senha Atual</label>
+                        <input type="password" placeholder="Digite sua senha atual">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nova Senha</label>
+                        <input type="password" placeholder="Digite a nova senha">
+                    </div>
+
+                </div>
+
+                <div class="form-group full">
+                    <label>Confirmar Nova Senha</label>
+                    <input type="password" placeholder="Confirme a nova senha">
+                </div>
+
+            </div>
+
+            <div class="settings-card">
+
+                <div class="card-title">
+
+                    <div>
+                        <h2>Notificações</h2>
+
+                        <p>
+                            Escolha quais avisos deseja receber.
+                        </p>
+                    </div>
+
+                    <span class="material-symbols-outlined">
+                        notifications
+                    </span>
+
+                </div>
+
+                <div class="switch-list">
+
+                    <label class="switch-row">
+                        <input type="checkbox" checked>
+                        <span>Receber notificações da plataforma</span>
+                    </label>
+
+                    <label class="switch-row">
+                        <input type="checkbox">
+                        <span>Receber novidades do Vireonn</span>
+                    </label>
+
+                </div>
+
+            </div>
+
+            <div class="actions">
+
+                <button type="button" class="btn-cancelar">
+                    Cancelar
+                </button>
+
+                <button type="submit" class="btn-salvar">
+                    Salvar Alterações
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

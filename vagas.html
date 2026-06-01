@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vireonn - Painel de Vagas</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="Estilos/vagas.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-left">
+            <div class="brand-logo">
+                <img src="Imagens/Logo.jpg" alt="Logo Vireonn" class="logo-img">
+                <span class="brand-text">Vireonn</span>
+            </div>
+        </div>
+
+        <nav class="nav-center">
+            <a href="#" class="nav-link active">
+                <span class="material-symbols-outlined nav-icon">work</span>
+                <span>Vagas</span>
+            </a>
+            <a href="perfil.html" class="nav-link">
+                <span class="material-symbols-outlined nav-icon">person</span>
+                <span>Meu Perfil</span>
+            </a>
+            <a href="mensagens.html" class="nav-link badge-link">
+                <span class="material-symbols-outlined nav-icon">chat</span>
+                <span>Mensagens</span>
+                <span class="nav-badge">1</span>
+            </a>
+            <a href="configU.html" class="nav-link">
+                <span class="material-symbols-outlined nav-icon">settings</span>
+                <span>Configurações</span>
+            </a>
+        </nav>
+
+        <div class="nav-right">
+            <button class="notification-btn">
+                <span class="material-symbols-outlined">notifications</span>
+                <span class="bell-dot"></span>
+            </button>
+            <div>
+                <a href="loginusuario.html" class="backlogin-btn">
+                    <span class="material-symbols-outlined">Logout</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="search-bar-section">
+        <div class="search-table">
+            <div class="search-cell main-search">
+                <span class="material-symbols-outlined search-icon">search</span>
+                <input type="text" placeholder="Buscar por cargo, habilidade ou empresa">
+            </div>
+            <div class="search-cell location-search">
+                <span class="material-symbols-outlined search-icon">location_on</span>
+                <input type="text" id="locationInput" placeholder="Cidade, estado ou remoto">
+            </div>
+            <div class="search-cell button-search">
+                <button class="btn-search">Buscar Vagas</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-grid">
+
+        <aside class="sidebar-filters">
+            <div class="filter-card">
+                <div class="filter-header">
+                    <h3>Filtros</h3>
+                    <button class="clear-filters-btn"><span class="material-symbols-outlined">delete</span></button>
+                </div>
+
+                <div class="filter-group">
+                    <label>Área</label>
+                    <div class="custom-select">
+                        <select id="area-filter">
+                            <option value="">Todas as áreas</option>
+                            <option value="tecnologia">Tecnologia da Informação</option>
+                            <option value="design">Design</option>
+                            <option value="dados">Dados e BI</option>
+                            <option value="marketing">Marketing Digital</option>
+                            <option value="rh">Recursos Humanos</option>
+                            <option value="financeiro">Financeiro</option>
+                            <option value="engenharia">Engenharia</option>
+                            <option value="administrativo">Administrativo</option>
+                            <option value="comercial">Comercial e Vendas</option>
+                            <option value="suporte">Suporte Técnico</option>
+                        </select>
+                        <span class="material-symbols-outlined">expand_more</span>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Localização</label>
+                    <select id="locationFilter" class="custom-select-input">
+                        <option value="all">Todas localizações</option>
+                        <option value="sao-paulo">São Paulo</option>
+                        <option value="rio-de-janeiro">Rio de Janeiro</option>
+                        <option value="belo-horizonte">Belo Horizonte</option>
+                        <option value="curitiba">Curitiba</option>
+                    </select>
+                    <label class="checkbox-container">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="label-text">Remoto</span>
+                        <span class="count-badge">1248</span>
+                    </label>
+                </div>
+
+                <div class="filter-group">
+                    <label>Faixa salarial</label>
+                    <div class="custom-select">
+                        <span class="placeholder">Selecione a faixa salarial</span>
+                        <span class="material-symbols-outlined">expand_more</span>
+                    </div>
+                </div>
+
+                <div class="filter-group last-group">
+                    <label>Tipo de contrato</label>
+                    <label class="checkbox-container">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="label-text">CLT</span>
+                        <span class="count-badge">2456</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="label-text">PJ</span>
+                        <span class="count-badge">876</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="label-text">Estágio</span>
+                        <span class="count-badge">342</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="label-text">Freelancer</span>
+                        <span class="count-badge">301</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        <span class="label-text">Temporário</span>
+                        <span class="count-badge">128</span>
+                    </label>
+                </div>
+            </div>
+        </aside>
+
+        <main class="jobs-main-content">
+            <div class="jobs-list-header">
+                <div class="jobs-count"><strong>2.847</strong> vagas encontradas</div>
+                <div class="jobs-sort">
+                    <span>Ordenar por:</span>
+                    <div class="sort-select">
+                        Mais relevantes <span class="material-symbols-outlined">expand_more</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- São Paulo -->
+            <div class="job-card" data-location="sao-paulo">
+                <div class="job-card-layout">
+                    <div class="job-logo-cell">
+                        <div class="company-logo logo-blue">
+                            <span class="material-symbols-outlined">deployed_code</span>
+                        </div>
+                    </div>
+                    <div class="job-details-cell">
+                        <h4 class="job-title">Desenvolvedor(a) Full Stack</h4>
+                        <div class="job-company-row">
+                            <span class="company-name">TechSolutions</span>
+                            <span class="material-symbols-outlined verified-icon">verified</span>
+                        </div>
+                        <div class="job-meta-row">
+                            <span><span class="material-symbols-outlined">location_on</span> São Paulo, SP</span>
+                            <span><span class="material-symbols-outlined">home_work</span> Híbrido</span>
+                        </div>
+                        <div class="job-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                    </div>
+                    <div class="job-actions-cell">
+                        <div class="job-salary">R$ 8.000 - R$ 12.000</div>
+                        <div class="job-contract-type">CLT</div>
+                        <div class="actions-row">
+                            <button class="btn-apply">Candidatar-se</button>
+                            <button class="btn-bookmark"><span
+                                    class="material-symbols-outlined">bookmark</span></button>
+                        </div>
+                        <div class="job-time">Há 2 horas</div>
+                    </div>
+                    <div class="job-menu-cell">
+                        <button class="btn-more-options"><span
+                                class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rio de Janeiro -->
+            <div class="job-card" data-location="rio-de-janeiro">
+                <div class="job-card-layout">
+                    <div class="job-logo-cell">
+                        <div class="company-logo logo-dark">
+                            <span class="logo-text-icon">ID</span>
+                        </div>
+                    </div>
+                    <div class="job-details-cell">
+                        <h4 class="job-title">Product Designer (Pleno)</h4>
+                        <div class="job-company-row">
+                            <span class="company-name">Inova Design</span>
+                            <span class="material-symbols-outlined verified-icon">verified</span>
+                        </div>
+                        <div class="job-meta-row">
+                            <span><span class="material-symbols-outlined">location_on</span> Rio de Janeiro, RJ</span>
+                            <span><span class="material-symbols-outlined">home_work</span> Remoto</span>
+                        </div>
+                        <div class="job-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Prototipagem</span>
+                            <span class="tag">User Research</span>
+                        </div>
+                    </div>
+                    <div class="job-actions-cell">
+                        <div class="job-salary">R$ 6.000 - R$ 9.000</div>
+                        <div class="job-contract-type">CLT</div>
+                        <div class="actions-row">
+                            <button class="btn-apply">Candidatar-se</button>
+                            <button class="btn-bookmark"><span
+                                    class="material-symbols-outlined">bookmark</span></button>
+                        </div>
+                        <div class="job-time">Há 4 horas</div>
+                    </div>
+                    <div class="job-menu-cell">
+                        <button class="btn-more-options"><span
+                                class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Belo Horizonte -->
+            <div class="job-card" data-location="belo-horizonte">
+                <div class="job-card-layout">
+                    <div class="job-logo-cell">
+                        <div class="company-logo logo-purple">
+                            <span class="material-symbols-outlined">analytics</span>
+                        </div>
+                    </div>
+                    <div class="job-details-cell">
+                        <h4 class="job-title">Analista de Dados Sênior</h4>
+                        <div class="job-company-row">
+                            <span class="company-name">DataMind</span>
+                            <span class="material-symbols-outlined verified-icon">verified</span>
+                        </div>
+                        <div class="job-meta-row">
+                            <span><span class="material-symbols-outlined">location_on</span> Belo Horizonte, MG</span>
+                            <span><span class="material-symbols-outlined">home_work</span> Híbrido</span>
+                        </div>
+                        <div class="job-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">ETL</span>
+                            <span class="tag">Excel</span>
+                        </div>
+                    </div>
+                    <div class="job-actions-cell">
+                        <div class="job-salary">R$ 7.000 - R$ 11.000</div>
+                        <div class="job-contract-type">CLT</div>
+                        <div class="actions-row">
+                            <button class="btn-apply">Candidatar-se</button>
+                            <button class="btn-bookmark"><span
+                                    class="material-symbols-outlined">bookmark</span></button>
+                        </div>
+                        <div class="job-time">Há 6 horas</div>
+                    </div>
+                    <div class="job-menu-cell">
+                        <button class="btn-more-options"><span
+                                class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Curitiba -->
+            <div class="job-card" data-location="curitiba">
+                <div class="job-card-layout">
+                    <div class="job-logo-cell">
+                        <div class="company-logo logo-navy">
+                            <span class="material-symbols-outlined">hub</span>
+                        </div>
+                    </div>
+                    <div class="job-details-cell">
+                        <h4 class="job-title">Engenheiro(a) de Software</h4>
+                        <div class="job-company-row">
+                            <span class="company-name">ByteCore</span>
+                            <span class="material-symbols-outlined verified-icon">verified</span>
+                        </div>
+                        <div class="job-meta-row">
+                            <span><span class="material-symbols-outlined">location_on</span> Curitiba, PR</span>
+                            <span><span class="material-symbols-outlined">home_work</span> Remoto</span>
+                        </div>
+                        <div class="job-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Kubernetes</span>
+                        </div>
+                    </div>
+                    <div class="job-actions-cell">
+                        <div class="job-salary">R$ 9.000 - R$ 13.000</div>
+                        <div class="job-contract-type">CLT</div>
+                        <div class="actions-row">
+                            <button class="btn-apply">Candidatar-se</button>
+                            <button class="btn-bookmark"><span
+                                    class="material-symbols-outlined">bookmark</span></button>
+                        </div>
+                        <div class="job-time">Há 8 horas</div>
+                    </div>
+                    <div class="job-menu-cell">
+                        <button class="btn-more-options"><span
+                                class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <aside class="sidebar-recommendations">
+            <div class="recommendations-card">
+                <div class="rec-header">
+                    <span class="material-symbols-outlined rec-spark">auto_awesome</span>
+                    <h5>Vagas recomendadas para você</h5>
+                </div>
+
+                <div class="rec-item">
+                    <table class="rec-layout-table">
+                        <tr>
+                            <td class="rec-logo-cell">
+                                <div class="rec-logo bg-navy-light">
+                                    <span class="material-symbols-outlined">cloud</span>
+                                </div>
+                            </td>
+                            <td class="rec-info-cell">
+                                <div class="rec-title">Engenheiro de DevOps Sênior</div>
+                                <div class="rec-company">CloudTech <span
+                                        class="material-symbols-outlined verified-sub">verified</span></div>
+                                <div class="rec-meta"><span class="material-symbols-outlined">home_work</span> Remoto
+                                </div>
+                            </td>
+                            <td class="rec-action-cell">
+                                <button class="btn-rec-bookmark"><span
+                                        class="material-symbols-outlined">bookmark</span></button>
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="rec-salary">R$ 10.000 - R$ 15.000</div>
+                </div>
+
+                <div class="rec-item">
+                    <table class="rec-layout-table">
+                        <tr>
+                            <td class="rec-logo-cell">
+                                <div class="rec-logo bg-teal-light">
+                                    <span class="material-symbols-outlined">groups</span>
+                                </div>
+                            </td>
+                            <td class="rec-info-cell">
+                                <div class="rec-title">Gerente de Projetos</div>
+                                <div class="rec-company">Inova Processos <span
+                                        class="material-symbols-outlined verified-sub">verified</span></div>
+                                <div class="rec-meta">
+                                    <span><span class="material-symbols-outlined">location_on</span> São Paulo,
+                                        SP</span>5
+                                    <span><span class="material-symbols-outlined">home_work</span> Híbrido</span>
+                                </div>
+                            </td>
+                            <td class="rec-action-cell">
+                                <button class="btn-rec-bookmark"><span
+                                        class="material-symbols-outlined">bookmark</span></button>
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="rec-salary">R$ 7.000 - R$ 10.000</div>
+                </div>
+
+                <div class="rec-item">
+                    <table class="rec-layout-table">
+                        <tr>
+                            <td class="rec-logo-cell">
+                                <div class="rec-logo bg-purple-light"><span
+                                        class="material-symbols-outlined">campaign</span></div>
+                            </td>
+                            <td class="rec-info-cell">
+                                <div class="rec-title">Especialista em Marketing Digital</div>
+                                <div class="rec-company">Mídia & Resultados <span
+                                        class="material-symbols-outlined verified-sub">verified</span></div>
+                                <div class="rec-meta">
+                                    <span><span class="material-symbols-outlined">location_on</span> Porto Alegre,
+                                        RS</span>
+                                    <span><span class="material-symbols-outlined">home_work</span> Remoto</span>
+                                </div>
+                            </td>
+                            <td class="rec-action-cell">
+                                <button class="btn-rec-bookmark"><span
+                                        class="material-symbols-outlined">bookmark</span></button>
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="rec-salary">R$ 5.000 - R$ 8.000</div>
+                </div>
+
+                <div class="rec-item">
+                    <table class="rec-layout-table">
+                        <tr>
+                            <td class="rec-logo-cell">
+                                <div class="rec-logo bg-orange-light"><span
+                                        class="material-symbols-outlined">trending_up</span></div>
+                            </td>
+                            <td class="rec-info-cell">
+                                <div class="rec-title">Analista de Negócios Pleno</div>
+                                <div class="rec-company">Smart Solutions <span
+                                        class="material-symbols-outlined verified-sub">verified</span></div>
+                                <div class="rec-meta">
+                                    <span><span class="material-symbols-outlined">location_on</span> Campinas, SP</span>
+                                    <span><span class="material-symbols-outlined">home_work</span> Híbrido</span>
+                                </div>
+                            </td>
+                            <td class="rec-action-cell">
+                                <button class="btn-rec-bookmark"><span
+                                        class="material-symbols-outlined">bookmark</span></button>
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="rec-salary">R$ 6.000 - R$ 9.000</div>
+                </div>
+
+                <a href="#" class="view-all-recommendations">Ver todas recomendações <span
+                        class="material-symbols-outlined">arrow_forward</span></a>
+            </div>
+        </aside>
+
+    </div>
+
+    <script>
+        const locationFilter = document.getElementById("locationFilter");
+        const jobs = document.querySelectorAll(".job-card");
+
+        locationFilter.addEventListener("change", () => {
+            const selected = locationFilter.value;
+
+            jobs.forEach(job => {
+                const location = job.dataset.location;
+
+                if (selected === "all" || location === selected) {
+                    job.style.display = "block";
+                } else {
+                    job.style.display = "none";
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>

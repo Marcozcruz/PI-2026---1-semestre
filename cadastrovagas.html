@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vireonn - Publicar Vaga</title>
+
+    <link rel="stylesheet" href="Estilos/cadastrovagas.css">
+
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="nav-left">
+            <div class="brand-logo">
+
+                <img src="Imagens/Logo.jpg" alt="Logo Vireonn" class="logo-img">
+
+                <span class="brand-text">
+                    Vireonn
+                </span>
+
+            </div>
+        </div>
+
+        <nav class="nav-center">
+
+            <a href="minhasvagas.html" class="nav-link">
+                <span class="material-symbols-outlined">work</span>
+                Minhas Vagas
+            </a>
+
+             <a href="perfilempresa.html" class="nav-link">
+                <span class="material-symbols-outlined">business</span>
+                Perfil Empresa
+            </a>
+
+            <a href="curriculos.html" class="nav-link">
+                <span class="material-symbols-outlined">description</span>
+                Currículos
+            </a>
+            <a href="mensagensE.html" class="nav-link">
+            <span class="material-symbols-outlined">chat</span>
+            Mensagens
+        </a>
+
+            <a href="configuraçoes.html" class="nav-link">
+                <span class="material-symbols-outlined">settings</span>
+                Configurações
+            </a>
+
+        </nav>
+
+        <div class="nav-right">
+
+            <button class="notification-btn">
+                <span class="material-symbols-outlined">notifications</span>
+            </button>
+
+            <a href="loginEmpresa.html" class="backlogin-btn">
+                    <span class="material-symbols-outlined">
+                        Logout
+                    </span>
+                </a>
+
+        </div>
+
+    </header>
+
+    <main class="page-container">
+
+        <section class="form-section">
+
+            <div class="page-header">
+
+                <div>
+                    <h1>
+                        Publicar nova vaga
+                    </h1>
+
+                    <p>
+                        Preencha as informações abaixo para divulgar uma oportunidade na Vireonn.
+                    </p>
+                </div>
+
+                <div class="header-icon">
+                    <span class="material-symbols-outlined">
+                        business_center
+                    </span>
+                </div>
+
+            </div>
+
+            <form class="job-form">
+
+                <div class="form-card">
+
+                    <h2>
+                        Informações principais
+                    </h2>
+
+                    <div class="form-grid">
+
+                        <div class="form-group full">
+                            <label for="titulo">
+                                Título da vaga
+                            </label>
+
+                            <input
+                                type="text"
+                                id="titulo"
+                                placeholder="Ex: Desenvolvedor Front-End Júnior">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="area">
+                                Área
+                            </label>
+
+                            <select id="area">
+                                <option>Selecione a área</option>
+                                <option>Tecnologia da Informação</option>
+                                <option>Design</option>
+                                <option>Dados e BI</option>
+                                <option>Marketing</option>
+                                <option>Recursos Humanos</option>
+                                <option>Financeiro</option>
+                                <option>Administrativo</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contrato">
+                                Tipo de contrato
+                            </label>
+
+                            <select id="contrato">
+                                <option>Selecione</option>
+                                <option>CLT</option>
+                                <option>PJ</option>
+                                <option>Estágio</option>
+                                <option>Freelancer</option>
+                                <option>Temporário</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cidade">
+                                Cidade
+                            </label>
+
+                            <input
+                                type="text"
+                                id="cidade"
+                                placeholder="Ex: São Paulo">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="modelo">
+                                Modelo de trabalho
+                            </label>
+
+                            <select id="modelo">
+                                <option>Selecione</option>
+                                <option>Presencial</option>
+                                <option>Híbrido</option>
+                                <option>Remoto</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="form-card">
+
+                    <h2>
+                        Salário e requisitos
+                    </h2>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="salario-min">
+                                Salário mínimo
+                            </label>
+
+                            <input
+                                type="text"
+                                id="salario-min"
+                                placeholder="Ex: R$ 3.000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="salario-max">
+                                Salário máximo
+                            </label>
+
+                            <input
+                                type="text"
+                                id="salario-max"
+                                placeholder="Ex: R$ 5.000">
+                        </div>
+
+                        <div class="form-group full">
+                            <label for="habilidades">
+                                Habilidades desejadas
+                            </label>
+
+                            <input
+                                type="text"
+                                id="habilidades"
+                                placeholder="Ex: HTML, CSS, JavaScript, React">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="form-card">
+
+                    <h2>
+                        Descrição da vaga
+                    </h2>
+
+                    <div class="form-group full">
+                        <label for="descricao">
+                            Descreva a oportunidade
+                        </label>
+
+                        <textarea
+                            id="descricao"
+                            placeholder="Fale sobre as responsabilidades, requisitos e benefícios da vaga..."></textarea>
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+
+                    <button type="button" class="btn-secondary">
+                        Salvar rascunho
+                    </button>
+
+                    <button type="submit" class="btn-primary">
+                        Publicar vaga
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <aside class="preview-section">
+
+            <div class="preview-card">
+
+                <h3>
+                    Prévia da vaga
+                </h3>
+
+                <div class="company-logo-preview">
+                    <span class="material-symbols-outlined">
+                        business_center
+                    </span>
+                </div>
+
+                <h4>
+                    Desenvolvedor Front-End Júnior
+                </h4>
+
+                <p class="company-name">
+                    Sua Empresa
+                </p>
+
+                <div class="preview-meta">
+                    <span>
+                        <span class="material-symbols-outlined">location_on</span>
+                        Cidade, Estado
+                    </span>
+
+                    <span>
+                        <span class="material-symbols-outlined">home_work</span>
+                        Modelo
+                    </span>
+                </div>
+
+                <div class="preview-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="preview-salary">
+                    R$ 3.000 - R$ 5.000
+                </div>
+
+                <button>
+                    Candidatar-se
+                </button>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+</body>
+
+</html>
